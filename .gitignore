@@ -1,0 +1,44 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+
+# ---- Market data (NOT committed: size + HistData license) ----
+data/
+data_cache/
+*.zip
+*.xlsx
+*.xls
+# raw/large CSV data; figures in assets/ are kept (see negation below)
+*.pkl
+
+# ---- Run artifacts / generated outputs ----
+real_data_output/
+robustness_output/
+stratified_output/
+walkforward_output/
+smc_mtf_output/
+v2_output/
+*.csv
+
+# Keep the curated figures referenced by the README
+!assets/
+!assets/*.png
+
+# ---- IDE / OS ----
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Local-only design notes (original V1 build spec, Chinese; README is the canonical doc) ----
+strategy_spec_for_build.md

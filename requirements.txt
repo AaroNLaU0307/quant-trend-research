@@ -1,0 +1,7 @@
+# Runtime + dev dependencies.
+# Developed and tested on Python 3.13 with the exact versions noted in comments.
+numpy>=1.24        # tested: 2.4.6   (core arrays, Monte-Carlo resampling)
+pandas>=2.1        # tested: 3.0.3   (uses 2.x+ resample/tz APIs; avoids removed fillna(method=))
+matplotlib>=3.6    # tested: 3.10.9  (figures only; engine has no plotting dependency)
+openpyxl>=3.1      # tested: 3.1.5   (reads HistData .xlsx, read_only + reset_dimensions)
+pytest>=7.4        # tested: 9.0.3   (test suite)
